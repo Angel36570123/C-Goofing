@@ -1,0 +1,15 @@
+D:\VSCode\repositories\C-Goofing\HelloWorld\bin\Debug\net9.0\HelloWorld.exe
+D:\VSCode\repositories\C-Goofing\HelloWorld\bin\Debug\net9.0\HelloWorld.deps.json
+D:\VSCode\repositories\C-Goofing\HelloWorld\bin\Debug\net9.0\HelloWorld.runtimeconfig.json
+D:\VSCode\repositories\C-Goofing\HelloWorld\bin\Debug\net9.0\HelloWorld.dll
+D:\VSCode\repositories\C-Goofing\HelloWorld\bin\Debug\net9.0\HelloWorld.pdb
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfoInputs.cache
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfo.cs
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.sourcelink.json
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.dll
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\refint\HelloWorld.dll
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.pdb
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\HelloWorld.genruntimeconfig.cache
+D:\VSCode\repositories\C-Goofing\HelloWorld\obj\Debug\net9.0\ref\HelloWorld.dll
